@@ -38,6 +38,132 @@
       "console": "integratedTerminal"
     },
     {
+      "name": "Run GuessNumber",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build GuessNumber",
+      "program": "${workspaceFolder}/Games/GuessNumber/bin/Debug/net10.0/GuessNumber.dll",
+      "cwd": "${workspaceFolder}/Games/GuessNumber",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run RockPaperScissors",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build RockPaperScissors",
+      "program": "${workspaceFolder}/Games/RockPaperScissors/bin/Debug/net10.0/RockPaperScissors.dll",
+      "cwd": "${workspaceFolder}/Games/RockPaperScissors",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run TicTacToe",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build TicTacToe",
+      "program": "${workspaceFolder}/Games/TicTacToe/bin/Debug/net10.0/TicTacToe.dll",
+      "cwd": "${workspaceFolder}/Games/TicTacToe",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run FourInARow",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build FourInARow",
+      "program": "${workspaceFolder}/Games/FourInARow/bin/Debug/net10.0/FourInARow.dll",
+      "cwd": "${workspaceFolder}/Games/FourInARow",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run CodeBreaker",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build CodeBreaker",
+      "program": "${workspaceFolder}/Games/CodeBreaker/bin/Debug/net10.0/CodeBreaker.dll",
+      "cwd": "${workspaceFolder}/Games/CodeBreaker",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Blackjack",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build Blackjack",
+      "program": "${workspaceFolder}/Games/Blackjack/bin/Debug/net10.0/Blackjack.dll",
+      "cwd": "${workspaceFolder}/Games/Blackjack",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run SeaBattle",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build SeaBattle",
+      "program": "${workspaceFolder}/Games/SeaBattle/bin/Debug/net10.0/SeaBattle.dll",
+      "cwd": "${workspaceFolder}/Games/SeaBattle",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Minefield",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build Minefield",
+      "program": "${workspaceFolder}/Games/Minefield/bin/Debug/net10.0/Minefield.dll",
+      "cwd": "${workspaceFolder}/Games/Minefield",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run SlidingPuzzle",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build SlidingPuzzle",
+      "program": "${workspaceFolder}/Games/SlidingPuzzle/bin/Debug/net10.0/SlidingPuzzle.dll",
+      "cwd": "${workspaceFolder}/Games/SlidingPuzzle",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run MazeRun",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build MazeRun",
+      "program": "${workspaceFolder}/Games/MazeRun/bin/Debug/net10.0/MazeRun.dll",
+      "cwd": "${workspaceFolder}/Games/MazeRun",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run MeteorDodge",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build MeteorDodge",
+      "program": "${workspaceFolder}/Games/MeteorDodge/bin/Debug/net10.0/MeteorDodge.dll",
+      "cwd": "${workspaceFolder}/Games/MeteorDodge",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run BrickBreaker",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build BrickBreaker",
+      "program": "${workspaceFolder}/Games/BrickBreaker/bin/Debug/net10.0/BrickBreaker.dll",
+      "cwd": "${workspaceFolder}/Games/BrickBreaker",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run MemoryEcho",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build MemoryEcho",
+      "program": "${workspaceFolder}/Games/MemoryEcho/bin/Debug/net10.0/MemoryEcho.dll",
+      "cwd": "${workspaceFolder}/Games/MemoryEcho",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run SpeedTyper",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build SpeedTyper",
+      "program": "${workspaceFolder}/Games/SpeedTyper/bin/Debug/net10.0/SpeedTyper.dll",
+      "cwd": "${workspaceFolder}/Games/SpeedTyper",
+      "console": "integratedTerminal"
+    },
+    {
       "name": "Run C#",
       "type": "coreclr",
       "request": "launch",
