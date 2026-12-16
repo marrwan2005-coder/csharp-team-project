@@ -3,6 +3,7 @@
 Four small console games written in C# for a university *Structured Programming* course.
 They stick to the basics from the course: **loops, arrays and methods**, with no classes of their own.
 Snake, Hangman and Tetris use plain arrays only; GradeBook also uses simple `List<>` collections.
+All four target .NET 10.
 
 | Game | What it is | Controls | Code explained |
 |------|-----------|----------|----------------|
