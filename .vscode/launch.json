@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Tetris",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build Tetris",
+      "program": "${workspaceFolder}/Games/Tetris/bin/Debug/net10.0/Tetris.dll",
+      "cwd": "${workspaceFolder}/Games/Tetris",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Snake",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build Snake",
+      "program": "${workspaceFolder}/Games/Snake/bin/Debug/net10.0/Snake.dll",
+      "cwd": "${workspaceFolder}/Games/Snake",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Hangman",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build Hangman",
+      "program": "${workspaceFolder}/Games/Hangman/bin/Debug/net10.0/Hangman.dll",
+      "cwd": "${workspaceFolder}/Games/Hangman",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run GradeBook",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build GradeBook",
+      "program": "${workspaceFolder}/Games/GradeBook/bin/Debug/net10.0/GradeBook.dll",
+      "cwd": "${workspaceFolder}/Games/GradeBook",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run C#",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Practice/bin/Debug/net10.0/MyCode.dll",
+      "cwd": "${workspaceFolder}/Practice",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+# private homework / practice files stay local
+Practice/
+
+.vscode/settings.json

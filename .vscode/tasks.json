@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/Practice/MyCode.csproj"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "build Tetris",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/Games/Tetris/Tetris.csproj"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "build Snake",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/Games/Snake/Snake.csproj"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "build Hangman",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/Games/Hangman/Hangman.csproj"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "build GradeBook",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/Games/GradeBook/GradeBook.csproj"],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}
