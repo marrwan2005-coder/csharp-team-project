@@ -81,3 +81,10 @@ docs/
   <Name>-explained.pdf                       (one line-by-line guide per game)
 .vscode/        Run-button setup for VS Code
 ```
+
+## Team
+
+| Name | ID | Role |
+|---|---|---|
+| Marrwan Gamal Danewar | 223102814 | Team leader |
+| Khaled Ibrahim El sherbiny Hassan | 223102718 | Member |
