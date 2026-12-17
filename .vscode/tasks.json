@@ -5,134 +5,214 @@
       "label": "build",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Practice/MyCode.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Practice/MyCode.csproj"
+      ],
       "problemMatcher": "$msCompile",
-      "group": { "kind": "build", "isDefault": true }
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
     },
     {
       "label": "build Tetris",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/Tetris/Tetris.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/Tetris/Tetris.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build Snake",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/Snake/Snake.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/Snake/Snake.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build Hangman",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/Hangman/Hangman.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/Hangman/Hangman.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build GradeBook",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/GradeBook/GradeBook.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/GradeBook/GradeBook.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build GuessNumber",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/GuessNumber/GuessNumber.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/GuessNumber/GuessNumber.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build RockPaperScissors",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/RockPaperScissors/RockPaperScissors.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/RockPaperScissors/RockPaperScissors.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build TicTacToe",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/TicTacToe/TicTacToe.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/TicTacToe/TicTacToe.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build FourInARow",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/FourInARow/FourInARow.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/FourInARow/FourInARow.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build CodeBreaker",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/CodeBreaker/CodeBreaker.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/CodeBreaker/CodeBreaker.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build Blackjack",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/Blackjack/Blackjack.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/Blackjack/Blackjack.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build SeaBattle",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/SeaBattle/SeaBattle.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/SeaBattle/SeaBattle.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build Minefield",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/Minefield/Minefield.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/Minefield/Minefield.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build SlidingPuzzle",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/SlidingPuzzle/SlidingPuzzle.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/SlidingPuzzle/SlidingPuzzle.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build MazeRun",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/MazeRun/MazeRun.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/MazeRun/MazeRun.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build MeteorDodge",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/MeteorDodge/MeteorDodge.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/MeteorDodge/MeteorDodge.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build BrickBreaker",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/BrickBreaker/BrickBreaker.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/BrickBreaker/BrickBreaker.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build MemoryEcho",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/MemoryEcho/MemoryEcho.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/MemoryEcho/MemoryEcho.csproj"
+      ],
       "problemMatcher": "$msCompile"
     },
     {
       "label": "build SpeedTyper",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/Games/SpeedTyper/SpeedTyper.csproj"],
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/SpeedTyper/SpeedTyper.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "build DotChase",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/DotChase/DotChase.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "build Library",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Games/Library/Library.csproj"
+      ],
       "problemMatcher": "$msCompile"
     }
   ]

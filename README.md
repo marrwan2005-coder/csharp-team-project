@@ -1,6 +1,6 @@
 # C# Console Games
 
-Seventeen small console games and a grade calculator, written in C# for a university *Structured Programming* course.
+Eighteen small console games, a grade calculator and a launcher menu, written in C# for a university *Structured Programming* course.
 They stick to the basics from the course: **loops, arrays and methods**, with no classes of their own.
 GradeBook also uses simple `List<>` collections; everything else uses plain arrays. All of them target .NET 10.
 
@@ -10,6 +10,7 @@ GradeBook also uses simple `List<>` collections; everything else uses plain arra
 |------|-----------|----------|----------------|
 | [Snake](Games/Snake) | Eat food, grow, don't hit the wall or yourself. It speeds up as you score. | Arrow keys or WASD, `Esc` quits | [PDF](docs/Snake-explained.pdf) |
 | [Tetris](Games/Tetris) | Falling blocks. Rotate and slide pieces, clear full rows, level up. Shows the next piece. | Left/Right move, Up or `X` rotate, Down soft drop, `Space` hard drop, `Esc` quits | [PDF](docs/Tetris-explained.pdf) |
+| [DotChase](Games/DotChase) | Eat every dot in the maze while three chasers hunt you. Power dots (`o`) let you eat them for a short time. 3 lives. | Arrow keys or WASD, `Esc` quits | [PDF](docs/DotChase-explained.pdf) |
 | [MeteorDodge](Games/MeteorDodge) | Steer your ship left and right to dodge falling meteors. More and faster as you score. | Left/Right or A/D, `Esc` quits | [PDF](docs/MeteorDodge-explained.pdf) |
 | [BrickBreaker](Games/BrickBreaker) | Bounce the ball off your paddle and break all 120 bricks. 3 lives. | Left/Right, `Esc` quits | [PDF](docs/BrickBreaker-explained.pdf) |
 
@@ -36,11 +37,12 @@ GradeBook also uses simple `List<>` collections; everything else uses plain arra
 | [MemoryEcho](Games/MemoryEcho) | Watch a growing list of colored numbers, then type it back from memory. | Type the numbers, Enter | [PDF](docs/MemoryEcho-explained.pdf) |
 | [SpeedTyper](Games/SpeedTyper) | Type 10 words as fast as you can and get your words per minute. | Type each word, Enter | [PDF](docs/SpeedTyper-explained.pdf) |
 
-### Tool
+### Tools
 
 | Program | What it is | Controls | Code explained |
 |------|-----------|----------|----------------|
 | [GradeBook](Games/GradeBook) | Enter your courses and scores, get letter grades, a report card and your weighted GPA. | Type values, Enter | [PDF](docs/GradeBook-explained.pdf) |
+| [Library](Games/Library) | A menu of every game here. Type a number to play, press Enter to come back. | Type a number, `q` quits | [PDF](docs/Library-explained.pdf) |
 
 ## Learn from the code
 
@@ -61,6 +63,8 @@ cd csharp-console-games
 dotnet run --project Games/Tetris
 ```
 
+Or open the menu of all games: `dotnet run --project Games/Library` (run it from inside the repository folder).
+
 Swap `Tetris` for any folder name in the tables above (for example `Games/Minefield`). The first run takes a few seconds to build.
 Press `Ctrl + C` to stop any game. For the real-time games and MazeRun, maximize the window first so the whole board fits.
 
@@ -76,7 +80,7 @@ Press `Ctrl + C` to stop any game. For the real-time games and MazeRun, maximize
 
 ```
 Games/
-  <Name>/       Program.cs + <Name>.csproj   (one folder per game, 18 in total)
+  <Name>/       Program.cs + <Name>.csproj   (one folder per program, 20 in total)
 docs/
   <Name>-explained.pdf                       (one line-by-line guide per game)
 .vscode/        Run-button setup for VS Code

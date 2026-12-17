@@ -171,6 +171,24 @@
       "program": "${workspaceFolder}/Practice/bin/Debug/net10.0/MyCode.dll",
       "cwd": "${workspaceFolder}/Practice",
       "console": "integratedTerminal"
+    },
+    {
+      "name": "Run DotChase",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build DotChase",
+      "program": "${workspaceFolder}/Games/DotChase/bin/Debug/net10.0/DotChase.dll",
+      "cwd": "${workspaceFolder}/Games/DotChase",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Library",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build Library",
+      "program": "${workspaceFolder}/Games/Library/bin/Debug/net10.0/Library.dll",
+      "cwd": "${workspaceFolder}/Games/Library",
+      "console": "integratedTerminal"
     }
   ]
 }
